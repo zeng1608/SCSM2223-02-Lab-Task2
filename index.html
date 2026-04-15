@@ -13,7 +13,9 @@
 		<h1>Kanban Board</h1>
 		<span id="taskCounter" class="task-counter">0</span>
 	</div>
+
 	<div class="top-actions">
+		<label for="priorityFilter">Priority:</label>
 		<select id="priorityFilter">
 			<option value="All">
 			All</option>
@@ -39,6 +41,7 @@
 
 	<section id="done" class="column">
 		<h2>Done</h2>
+		<button id="clearDone" type="button">Clear All</button>
 		<ul class="task-list"></ul>
 		<button class="add-task">+ Add Task</button>
 	</section>
@@ -46,7 +49,7 @@
 
 <div id="taskModal" class="modal hidden">
 	<div class="modal-content">
-		<h2>Add Task</h2>
+		<h2 id="modalTitle">Add Task</h2>
 
 		<form id="taskForm">
 			<label for="taskTitle">Title</label>
@@ -66,7 +69,7 @@
 			<input type="date" id="taskDueDate" name="taskDueDate">
 
 			<div class="modal-buttons">
-				<button type="submit">Save</button>
+				<button type="submit" id="saveTaskBtn">Save</button>
 				<button type="button" id="cancel">Cancel</button>
 			</div>
 		</form>
